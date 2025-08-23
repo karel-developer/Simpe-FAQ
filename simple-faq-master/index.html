@@ -1,114 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Karel Bejarano">
+  <meta name="description" content="Simple FAQ">
+  <meta name="keywords" content="FAQ, Questions, Answers">
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <title>Simple FAQ | devChallenges.io</title>
 
-    <link
-      rel="icon"
-      href="resources/favicon.ico"
-      type="image/x-icon"
-      sizes="96x96"
-    />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      font-family: "Inter", sans-serif;
+      color: #030616;
+      background-color: #F8FAFC;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a {
+      text-decoration: none;
+      color: #4E80EE;
+    }
+    a:hover { text-decoration: underline; }
+    h1, h2 { font-weight: 600; }
+    h1, p, h2, li { cursor: text; }
 
-    <title>Simple FAQ | devChallenges.io</title>
+    header {
+      background-color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .Subtitle {
+      font-size: 0.9rem;
+      color: rgb(55, 65, 81);
+    }
 
-    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
+    .container {
+      padding: 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 2rem 0 1rem;
+    }
+    .content-text { margin-bottom: 1rem; }
+    ol, ul { margin-left: 1.5rem; }
+    li { margin: 0.5rem 0; }
+    .hr {
+      margin: 2rem 0;
+      background-color: #D2D5DA;
+      height: 1px;
+      border: none;
+    }
+    .under-text { margin-top: 1rem; }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: rgb(55, 65, 81);
+      margin: 2rem 0 1rem;
+    }
+
+    @media (min-width: 768px) {
+      html, body {
+        height: 100%;
       }
-
       body {
-        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
       }
-
-      .author-info {
-        font-size: 14px;
-        text-align: center;
-        margin-top: 16px;
-        color: rgb(55, 65, 81);
+      header { padding: 1.5rem 1rem; }
+      h1 { font-size: 1.8rem; }
+      .Subtitle { font-size: 0.85rem; }
+      .container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 2rem;
       }
+      h2 { font-size: 1.2rem; margin: 1rem 0; }
+      .content-text, .under-text, li, p { font-size: 0.9rem; }
+      footer { margin: 0.5rem 0; }
+    }
+  </style>
+</head>
 
-      .author-info a {
-        text-decoration: none;
-      }
-    </style>
-  </head>
-  <body>
-    <!-- 
-    Frequently Asked Questions
-  
-    Browse through the most frequently asked questions
-  
-    How can I track my order?
-  
-    You can track your order using the following steps
-  
-    Go to the Order Tracking page.
-  
-    Enter your order number and email address.
-  
-    Click on the Track Order button to view the current status of your shipment.
-  
-    If you encounter any issues, please visit our Help Center.
-  
-    What is your return policy?
-  
-    We offer a 30-day return policy on most items. Here are some key points
-  
-    Items must be in original condition
-  
-    Unworn, unused, and unwashed.
-  
-    Include original packaging and tags
-  
-    All items should be returned with their original packaging and tags.
-  
-    Proof of purchase
-  
-    A receipt or proof of purchase is required.
-  
-    For more detailed information, read our full Return Policy.
-  
-  -->
+<body>
+  <header>
+    <h1>Frequently Asked Questions</h1>
+    <p class="Subtitle">Browse through the most frequently asked questions</p>
+  </header>
 
-    <header>
-      <h1>Frequently Asked Questions</h1>
-      <p>Browse through the most frequently asked questions</p>
-    </header>
-
-    <div class="container">
-      <div class="content">
-        <h2>How can I track my order?</h2>
-        <p>You can track your order using the following steps:</p>
-        <ol>
-          <li>Go to the Order <a href="#">Tracking page</a>.</li>
-          <li>Enter your order number and email address.</li>
-          <li>Click on the Track Order button to view the current status of your shipment.</li>
-        </ol>
-        <p>If you encounter any issues, please visit our <a href="#">Help Center</a>.</p>
-
-        <hr>
-
-        <h2>What is your return policy?</h2>
-        <p>We offer a 30-day return policy on most items. Here are some key points</p>
-        <ul>
-          <li><b>Items must be in original condition</b>: Unworn, unused, and unwashed.</li>
-          <li><b>Include original packaging and tags</b>: All items should be returned with their original packaging and tags.</li>
-          <li><b>Proof of purchase</b>: A receipt or proof of purchase is required.</li>
-        </ul>
-        </div>
-     
+  <div class="container">
+    <div>
+      <h2>How can I track my order?</h2>
+      <p class="content-text">You can track your order using the following steps:</p>
+      <ol>
+        <li>Go to the Order <a href="#">Tracking page</a>.</li>
+        <li>Enter your order number and email address.</li>
+        <li>Click on the Track Order button to view the current status of your shipment.</li>
+      </ol>
+      <p class="under-text">If you encounter any issues, please visit our <a href="#">Help Center</a>.</p>
     </div>
 
-    <div class="author-info">
-      Coded by <a href="https://github.com/karel-developer">Karel Bejarano</a> | Challenge by
-      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
-        >devChallenges.io</a
-      >.
+    <hr class="hr">
+
+    <div>
+      <h2>What is your return policy?</h2>
+      <p class="content-text">We offer a 30-day return policy on most items. Here are some key points:</p>
+      <ul>
+        <li><b>Items must be in original condition</b>: Unworn, unused, and unwashed.</li>
+        <li><b>Include original packaging and tags</b>: All items should be returned with their original packaging and tags.</li>
+        <li><b>Proof of purchase</b>: A receipt or proof of purchase is required.</li>
+      </ul>
+      <p class="under-text">For more detailed information, read our full <a href="#">Return Policy</a>.</p>
     </div>
-  </body>
+  </div>
+
+  <footer>
+    Coded by <a href="https://github.com/karel-developer">Karel Bejarano</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+  </footer>
+</body>
 </html>
